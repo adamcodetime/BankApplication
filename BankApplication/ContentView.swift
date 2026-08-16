@@ -51,7 +51,7 @@ struct ContentView: View {
             .buttonStyle(.borderedProminent)
             .tint(.blue) // Replaced custom color extension fallback for preview compilation
             .foregroundStyle(.white)
-            Text("V 0.5.0 Alpha")
+            Text("V 0.5.1 Alpha")
                 .font(.footnote)
         }
     }
